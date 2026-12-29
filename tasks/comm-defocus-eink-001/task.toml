@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-defocus-eink-001"
+version = "0.1.0"
+description = "Match two optical profiles and recover 30 case-sensitive rows from defocused photographs of ten real e-ink displays."
+keywords = ["vle", "D11", "comm", "e-ink", "camera-calibration", "optical-defocus", "multi-image", "text-recognition"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.5713637"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 16
+image_resolution = "1180x730"
+reward_rule = "1 iff all ten exact profile assignments and all thirty ordered, space-stripped, case-sensitive row strings are correct. Otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,33 @@
+{
+  "task_id": "comm-defocus-eink-001",
+  "images": 16,
+  "bytes": 23729456,
+  "sorted_asset_manifest_sha256": "99efd310e91d460f6920b77262d9561923fe8df1b022a972da1f0145f6d39855",
+  "instruction_sha256": "882d374d997d6d6d27155f09f5c17ae0d84350c9b63e29f2ae3a71dd455b3fdf",
+  "controls": {
+    "ids_only": 0,
+    "file_sizes": 0,
+    "reorder": 1,
+    "empty": 0,
+    "wrong_type": 0,
+    "extra": 0
+  },
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "airgapped": false,
+  "reported_web_searches": 0,
+  "trials": [
+    {
+      "reward": 0,
+      "diagnostic": "10/10 profiles, 27/30 lines, 285/288 characters",
+      "submission_sha256": "9f2363f1e8558eae8ba27a476019070b5a9170fde2d45d85709a680109ef51a2",
+      "archived_answer_sha256": "c50604f0f792d0be5aad23c7090fb0e301da7e66173e502fe519d067195c47e4"
+    },
+    {
+      "reward": 0,
+      "diagnostic": "10/10 profiles, 29/30 lines, 287/288 characters",
+      "submission_sha256": "296ed56d9fba73308809173eac8e48b2bff3d171840ca8f897552c3881f326e5",
+      "archived_answer_sha256": "f60bc22337e6fd3cedfa6602fc8c1f8e38c37780ac32b7b697cb321e30c4290c"
+    }
+  ]
+}

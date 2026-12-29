@@ -1,0 +1,122 @@
+{
+  "steps_10_to_14/CAM01_focused/focusStep_12_verdanaRef_size_30_sample_0001.tif": {
+    "asset": "X_sharp.png",
+    "byte_length": 6945700,
+    "sha256": "302b2562bd932b8a90f528f67e2fe9d72d2e34de3b680b08b07e06844d6c4457"
+  },
+  "steps_10_to_14/CAM01_focused/focusStep_14_timesR_size_30_sample_0001.tif": {
+    "asset": "Y_sharp.png",
+    "byte_length": 6945660,
+    "sha256": "7405bf42445fc7d99c3808656cf3e8b16a56e6a499367cdb4a61e4c6eeb25284"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_PSF.tif": {
+    "asset": "X_point.png",
+    "byte_length": 6945640,
+    "sha256": "2eae3861e168bc3d256c9f10169c5efe545433fd82d9b3cddaed7755e6e3d598"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0001.tif": {
+    "asset": "X_blurred.png",
+    "byte_length": 6945774,
+    "sha256": "184f5c92d53dd5a31aa32d04161451e11560f0b91eaaceb8c598a4915d74230a"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0002.tif": {
+    "asset": "C.png",
+    "byte_length": 6945740,
+    "sha256": "1d646d423613609fa9cd8a779a0c03b4b08e5c56724d74150cd2677842ea96e6"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0002.txt": {
+    "byte_length": 32,
+    "sha256": "9d3630ca3a409b04811358a0a1dcca6f380e4bbf104df8f72aadf7c13fb3310b"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0003.tif": {
+    "asset": "H.png",
+    "byte_length": 6945732,
+    "sha256": "970d380940bc653559d9373d296ac22b2031565a62d7905776d76be6d24aef9b"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0003.txt": {
+    "byte_length": 32,
+    "sha256": "16a69cf8a46815c4f4d2e9afef68829b0c1b26cd67442ae35bdaca5e95ec1ca4"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0004.tif": {
+    "asset": "J.png",
+    "byte_length": 6945720,
+    "sha256": "c8f5d362eeb98b8240c2f6900b8280274e14bc8454173b4f027a1a835bb3b75c"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0004.txt": {
+    "byte_length": 32,
+    "sha256": "3a53e978c986b672e22c0ae373ed0526af2a41596df5872045ca79a847e27592"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0005.tif": {
+    "asset": "B.png",
+    "byte_length": 6945704,
+    "sha256": "63fdd2256999b50882a512a3c72f35ccd2b4d19ba910e229853d34650d7d2543"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0005.txt": {
+    "byte_length": 32,
+    "sha256": "fd1324e67d17e3598b9097b46d831f70a2a16b2d037c5acf06c0ee029f08bd48"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0006.tif": {
+    "asset": "I.png",
+    "byte_length": 6945740,
+    "sha256": "4bb6156d66c77123f795a5fdd49b991cee442055f1c77a6825fbeccd73c3dd8e"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_12_verdanaRef_size_30_sample_0006.txt": {
+    "byte_length": 32,
+    "sha256": "bc2829e744c68f601101b7e63a04b64be328f05cf79c8e5007b9bde49f45fd35"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_PSF.tif": {
+    "asset": "Y_point.png",
+    "byte_length": 6945630,
+    "sha256": "171fbe9d9badf40c3447436963a1076017eafd09f352ed341d52f2f028415330"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0001.tif": {
+    "asset": "Y_blurred.png",
+    "byte_length": 6945736,
+    "sha256": "a2dc88816ef8acb2fae08c615e92338499d2dbe017bfe5235441ac2e2bb3ceb4"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0002.tif": {
+    "asset": "D.png",
+    "byte_length": 6945712,
+    "sha256": "d90b54d4a243bb9cdd6774fd0534b15045d7e31e2402edd28107eb41252f495c"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0002.txt": {
+    "byte_length": 32,
+    "sha256": "8ec4d2e2f12c3d176f12751afaaff16629987656f8ddc7186e13d23e522ba4c7"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0003.tif": {
+    "asset": "E.png",
+    "byte_length": 6945732,
+    "sha256": "85872fe41b44524e815664ec8151da5970a1a6633442c93b76d5ac3e43b86685"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0003.txt": {
+    "byte_length": 32,
+    "sha256": "d81bb42d5c801de46c43ee0e66ee1270a36e1e9c55a66163eb14f2be97cde7ab"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0004.tif": {
+    "asset": "F.png",
+    "byte_length": 6945740,
+    "sha256": "c4e0e3e4d657971e266b1ad7ecc3603cc0058db542b8fc6dab518a3a0eb882a8"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0004.txt": {
+    "byte_length": 32,
+    "sha256": "2b7f9ee22a0d94e0a2361804826cd2e0c188086c49d8ca70685a4ebaac15d473"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0005.tif": {
+    "asset": "A.png",
+    "byte_length": 6945732,
+    "sha256": "3834c71d67a2ff95db99c23d7760d56c755885ae7f11c092299cf79d14a47dcb"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0005.txt": {
+    "byte_length": 32,
+    "sha256": "5fd0af4cf01aaf95c16b4c89710edc03730e9977cfaa4f8008fdd11600062701"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0006.tif": {
+    "asset": "G.png",
+    "byte_length": 6945750,
+    "sha256": "e49a4b440742cbed6ccd70217c8e8e6bd34537ad0e683db2c5b6fddb860724a2"
+  },
+  "steps_10_to_14/CAM02_blurred/focusStep_14_timesR_size_30_sample_0006.txt": {
+    "byte_length": 32,
+    "sha256": "e9966541bf254d4a5ba30d6d71b324b98185f8e575dc8fc78f82ec0dd26f67dc"
+  }
+}
