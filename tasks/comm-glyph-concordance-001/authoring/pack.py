@@ -5,17 +5,16 @@ import random
 from pathlib import Path
 from PIL import Image
 
-FAMILIES = ['戈戊戌戎我戒伐武', '未朿東禾年生休焚', '大天女母好安子孫', '日月明臣自見耳聞',
-            '犬豕象馬鹿虎鳥隹', '雨雷田甲申王玉土', '京高享家宅室官寶', '弓射車鼎鬲皿酉尊']
+FAMILIES = ['亳京享高宫宔宋宅', '宜寑室宰家寅安寶', '執埶彶及受爰爯爲', '貝貞責貯買賓鼎員',
+            '酉尊奠爵飲豊豐鬳', '御衛韋降逆正此步', '雞隻雍隹鳥鳴魯魚', '彭鼓壴喜嘉辛辥商']
 HEADS = ''.join(FAMILIES)
-SEED = 0xB019A609C582721398CE4470ADB0516F
+SEED = 0x7B3787D501E8DF175431C03ED0390248
 
 def specimens(root, char):
     periods = []
     for i in '1234':
         pool = sorted(f for f in (root / char).glob('005*') if len(f.stem) == 14
-                      and f.stem[7] == i and f.suffix.lower() in ('.jpg', '.png')
-                      and (char != '日' or f.stem.endswith('0537')))
+                      and f.stem[7] == i and f.suffix.lower() in ('.jpg', '.png'))
         periods.append(pool[:1 if i == '4' else 4])
     assert list(map(len, periods)) == [4,4,4,1], char
     assert len({(p.stem[3:7], p.stem[-4:]) for row in periods for p in row}) == 1
@@ -25,7 +24,7 @@ def build(root, out, private):
     rng = random.Random(SEED)
     out.mkdir(parents=True, exist_ok=True)
     private.mkdir(parents=True, exist_ok=True)
-    packing = random.Random(0x9651F073715383FDF3451BD87500E4AB)
+    packing = random.Random(0xBD33326402B4B21CD05BF0EE0AE17791)
     order = {b: packing.sample(range(8),8) for b in "ABC"}
     images = {k: specimens(root, k) for k in HEADS}
     grid = rng.sample(list(HEADS), 64)
