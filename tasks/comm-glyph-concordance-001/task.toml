@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-glyph-concordance-001"
+version = "0.1.0"
+description = "Reconstruct a four-period palaeographic concordance from row, column and block indexes and a sheet cut through the middle of its entries."
+keywords = ["vle", "D11", "comm", "palaeography", "oracle-bone", "bronze", "small-seal", "multi-image", "document-reconstruction"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.20037584"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 33
+image_resolution = "1920x1920"
+reward_rule = "1 iff every A, B, C and D row contains the exact ordered IDs and all D restoration turns. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
